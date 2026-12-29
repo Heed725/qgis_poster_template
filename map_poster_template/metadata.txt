@@ -1,0 +1,20 @@
+[general]
+name=Map Poster Template
+description=Create editable A2 and A3 map posters from your QGIS canvas
+about=Use the bundled full-page and circular layouts with current map layers or the Gold and Green OpenFreeMap styles.
+version=1.0.0
+qgisMinimumVersion=3.40
+qgisMaximumVersion=4.99
+author=Hemed Lungo
+email=hemedlungo@gmail.com
+homepage=https://github.com/Heed725/qgis_poster_template
+repository=https://github.com/Heed725/qgis_poster_template
+tracker=https://github.com/Heed725/qgis_poster_template/issues
+category=Plugins
+tags=poster,layout,cartography,print,vector tiles
+experimental=False
+deprecated=False
+server=False
+hasProcessingProvider=no
+icon=icon.svg
+changelog=1.0.0: Package the supplied A2 and A3 designs and Gold and Green styles as an editable QGIS poster workflow.
